@@ -1,0 +1,10 @@
+CREATE
+------
+curl -s -X POST http://127.0.0.1:8000/records \
+  -H "Content-Type: application/json" \
+  -d '{"name":"Test User 2","age":35,"city":"Seattle","occupation":"Employee Unknown","salary":910000,"years_experience":9,"satisfaction_score":6.9}'
+
+DELETE
+------
+# Use -X DELETE (hyphen before X). Without it, curl does GET and the record stays.
+curl -s -X DELETE http://127.0.0.1:8000/records/20

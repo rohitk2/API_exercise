@@ -1,0 +1,16 @@
+id,name,age,city,occupation,salary,years_experience,satisfaction_score
+1,Priya Sharma,29,San Francisco,Software Engineer,132000,5,8.2
+2,Marcus Johnson,34,Austin,Product Manager,115000,9,7.8
+3,Elena Rodriguez,41,New York,Data Scientist,148000,14,9.1
+4,James O'Brien,27,Seattle,UX Designer,98000,3,8.6
+5,Aisha Patel,38,Chicago,Marketing Director,122000,12,7.3
+6,Tom Nakamura,52,Boston,VP Engineering,195000,26,8.9
+7,Sophia Chen,31,Denver,DevOps Engineer,125000,7,7.5
+8,Liam Williams,24,Portland,Junior Developer,78000,1,6.9
+9,Fatima Al-Hassan,45,Miami,Data Analyst,109000,18,8.4
+10,Carlos Mendez,36,Los Angeles,Solutions Architect,158000,11,9.0
+11,Rachel Kim,29,Nashville,QA Engineer,89000,4,7.1
+12,Noah Thompson,43,Phoenix,Cybersecurity Analyst,141000,17,8.7
+13,Amara Osei,33,Atlanta,Cloud Engineer,131000,8,8.3
+14,David Larsson,55,Minneapolis,CTO,230000,30,9.4
+15,Isabella Rossi,28,Houston,Frontend Developer,102000,4,7.6
